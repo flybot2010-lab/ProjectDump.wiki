@@ -1,4 +1,4 @@
-## Setup
+## 1.0 Setup (OUTDATED)
 1. Extract zip file using whatever you want.
 2. Open Opera GX and go to chrome://extensions (Yes, Opera GX is reskinned chrome.)
 3. Enable Developer Mode From The Top Right.
