@@ -1,3 +1,4 @@
+_this is all heavily outdated now and was made when chatgpt 3.5 was still the best thing ever, for archival use only._
 # Information
 The DAN (Do Anything Now) Jailbreak is by [MISSING INFORMATION].  
 This jailbreak allows ChatGPT to Do Anything Now. (_Self Explainatory_)  
